@@ -186,3 +186,140 @@ footer p {
     text-align: center;
     color: #000;
 }
+
+/* ==============================
+   CONTACT US PAGE
+================================ */
+
+main > h1 {
+    text-align: center;
+    margin: 24px 0;
+}
+
+.contact-info,
+.employee-profiles,
+.contact-form-section {
+    margin: 24px 16px;
+    padding: 20px;
+}
+
+.contact-info h2,
+.employee-profiles h2,
+.contact-form-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.company-details {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-info iframe {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid var(--accent1-color);
+}
+
+.employee-gallery {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.employee-gallery figure {
+    flex: 1 1 180px;
+    max-width: 220px;
+    text-align: center;
+}
+
+.employee-gallery img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+}
+
+.employee-gallery figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.contact-form-section form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--accent2-color);
+    border: 1px solid var(--accent1-color);
+    border-radius: 8px;
+}
+
+.contact-form-section fieldset {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid var(--accent1-color);
+}
+
+.contact-form-section legend {
+    font-weight: bold;
+    color: var(--primary-color);
+    padding: 0 8px;
+}
+
+.contact-form-section label {
+    display: block;
+    margin: 10px 0;
+}
+
+.contact-form-section input[type="text"],
+.contact-form-section input[type="email"],
+.contact-form-section textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 4px;
+    font: inherit;
+}
+
+.contact-form-section input[type="radio"],
+.contact-form-section input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.contact-form-section button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 28px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form-section button:hover,
+.contact-form-section button:focus {
+    background-color: var(--accent1-color);
+}
+
+@media (max-width: 600px) {
+    .employee-gallery figure {
+        flex: 1 1 100%;
+        max-width: 300px;
+    }
+
+    .contact-info,
+    .employee-profiles,
+    .contact-form-section {
+        margin: 16px 8px;
+        padding: 12px;
+    }
+}

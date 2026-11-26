@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Wild River Rafters for rafting reservations, general enquiries, and information about our river adventures.">
+    <meta name="author" content="Christian Uchenna Nzegwu">
+    <title>Contact Us | Wild River Rafters</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpeg" alt="Wild Rivers Logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact Us</h1>
+
+        <section class="contact-info">
+            <h2>Get in Touch</h2>
+
+            <div class="company-details">
+                <p><strong>Wild River Rafters</strong></p>
+                <p>15 River Adventure Road, Awka, Anambra State, Nigeria</p>
+                <p>Phone: +234 8130377035</p>
+                <p>Email: info@wildriverrafters.example</p>
+            </div>
+
+            <iframe src="https://www.google.com/maps?q=Awka,Anambra,Nigeria&output=embed" height="300" title="Map showing Awka, Anambra State, Nigeria" loading="lazy">
+            </iframe>
+        </section>
+
+        <section class="employee-profiles">
+            <h2>Meet Our Team</h2>
+
+            <div class="employee-gallery">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Wild River Rafters company manager">
+                    <figcaption>John Okafor – Company Manager</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee2.jpg" alt="Wild River Rafters rafting guide">
+                    <figcaption>David Johnson – Head Rafting Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee3.jpg" alt="Wild River Rafters customer service representative">
+                    <figcaption>Mary Nwosu – Customer Service Officer</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Purpose of Your Message</legend>
+
+                    <label>
+                        <input type="radio" name="purpose" value="general" required>
+                        General Inquiry
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="reservation">
+                        Reservation Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Wild River Rafters | Christian Uchenna Nzegwu</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.svg" alt="Facebook" width="32"></a>
+            <a href="https://instagram.com"><img src="images/instagram.svg" alt="Instagram" width="32"></a>
+            <a href="https://youtube.com"><img src="images/youtube.png" alt="Youtube" width="32"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>
