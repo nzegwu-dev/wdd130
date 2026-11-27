@@ -323,3 +323,76 @@ main > h1 {
         padding: 12px;
     }
 }
+
+/* Contact page: map and form side by side */
+.contact-main-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.contact-main-layout .contact-info,
+.contact-main-layout .contact-form-section {
+    margin: 0;
+    padding: 20px;
+    min-width: 0;
+}
+
+.contact-main-layout .contact-form-section form {
+    max-width: 100%;
+    margin: 0;
+}
+
+/* Stack the map and form on smaller screens */
+@media (max-width: 700px) {
+    .contact-main-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 12px;
+    }
+}
+
+.contact-info iframe {
+    display: block;
+    width: 100%;
+}
+
+/* Adjust contact form to match Week 5 wireframe */
+
+.contact-form-section form {
+    padding: 12px;
+}
+
+.contact-form-section fieldset {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.contact-form-section label {
+    margin: 6px 0;
+}
+
+.contact-form-section input[type="text"],
+.contact-form-section input[type="email"],
+.contact-form-section textarea {
+    padding: 8px;
+    margin-top: 3px;
+}
+
+.contact-form-section textarea {
+    height: 75px;
+}
+
+.contact-form-section button {
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+
+/* Adjust map height */
+.contact-info iframe {
+    height: 360px;
+}
