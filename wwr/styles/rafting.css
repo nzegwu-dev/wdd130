@@ -356,3 +356,327 @@ main > h1 {
         padding: 12px;
     }
 }
+/* ==============================
+   HOME PAGE STYLING
+================================ */
+
+/* HOME HERO IMAGE AND HEADING */
+
+.home-hero {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    background-color: rgba(38, 70, 83, 0.85);
+    font-size: 2rem;
+}
+
+/* HOME INTRODUCTION */
+
+.home-intro {
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+.home-intro h2 {
+    margin-bottom: 15px;
+}
+
+.home-intro p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.6;
+}
+
+/* CALL TO ACTION */
+
+.home-cta {
+    display: inline-block;
+    margin: 15px;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.home-cta:hover,
+.home-cta:focus {
+    background-color: var(--accent1-color);
+}
+
+/* NEWSLETTER FORM */
+
+.newsletter {
+    margin: 25px 16px;
+    padding: 20px;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.newsletter p {
+    line-height: 1.5;
+}
+
+.newsletter form {
+    max-width: 450px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.newsletter label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.newsletter input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 4px;
+    font: inherit;
+}
+
+.newsletter button {
+    display: block;
+    margin: 15px auto 0;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover,
+.newsletter button:focus {
+    background-color: var(--accent1-color);
+}
+
+/* HOME PAGE CSS GRID */
+
+.home-offerings {
+    margin: 25px 16px;
+    padding: 20px;
+}
+
+.home-offerings h2 {
+    margin-bottom: 20px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.home-card {
+    padding: 15px;
+    background-color: #f4f4f4;
+    border: 1px solid var(--accent1-color);
+    border-radius: 8px;
+}
+
+.home-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.home-card h3 {
+    margin: 15px 0;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.home-card p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* HOME PAGE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .home-hero img {
+        height: 260px;
+    }
+
+    .home-hero h1 {
+        font-size: 1.4rem;
+        padding: 12px;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-intro,
+    .newsletter,
+    .home-offerings {
+        margin: 12px 8px;
+        padding: 12px;
+    }
+}
+/* ==============================
+   TRIPS PAGE STYLING
+================================ */
+
+.trips-heading {
+    text-align: center;
+    padding: 25px 16px;
+    margin: 20px 16px;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.trips-heading h1 {
+    margin-bottom: 15px;
+}
+
+.trips-heading p {
+    line-height: 1.6;
+}
+
+.trips-cta {
+    display: inline-block;
+    margin: 12px;
+    padding: 12px 22px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.trips-cta:hover,
+.trips-cta:focus {
+    background-color: var(--accent1-color);
+}
+
+.trip-list,
+.trip-table-section,
+.trips-contact {
+    margin: 25px 16px;
+    padding: 20px;
+}
+
+.trip-list h2,
+.trip-table-section h2,
+.trips-contact h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.trip-card {
+    margin: 0;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border: 1px solid var(--accent1-color);
+    border-radius: 8px;
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.trip-card h3 {
+    color: var(--primary-color);
+    text-align: center;
+    margin: 15px 0;
+}
+
+.trip-card p {
+    line-height: 1.5;
+    margin: 10px 0;
+}
+
+.trip-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.trip-table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-table-wrapper th,
+.trip-table-wrapper td {
+    padding: 12px;
+    border: 1px solid var(--accent1-color);
+    text-align: left;
+}
+
+.trip-table-wrapper th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.trip-table-wrapper tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+.trips-contact {
+    text-align: center;
+    background-color: var(--accent2-color);
+    border-radius: 8px;
+}
+
+.trips-contact p {
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .trip-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-list,
+    .trip-table-section,
+    .trips-contact {
+        margin: 12px 8px;
+        padding: 12px;
+    }
+}
